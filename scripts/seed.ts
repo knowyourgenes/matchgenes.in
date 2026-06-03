@@ -77,11 +77,11 @@ const NUGGETS = [
     readTime: 3,
     variant: 1,
     daysAgo: 1,
-    body: `Walk through any Indian kitchen and milk shows up everywhere — in chai, in curd, in paneer, in the morning glass forced on a reluctant child. The biology is quieter on the subject.
+    body: `Walk through any Indian kitchen and milk shows up everywhere - in chai, in curd, in paneer, in the morning glass forced on a reluctant child. The biology is quieter on the subject.
 
 ## The default is not what you were taught
 
-Lactase persistence — the ability to keep producing the lactase enzyme into adulthood — is a relatively recent mutation, common in Northern European populations. Across most of South Asia, the persistence allele is close to absent. The default state on this subcontinent is to stop making the enzyme entirely after weaning.
+Lactase persistence - the ability to keep producing the lactase enzyme into adulthood - is a relatively recent mutation, common in Northern European populations. Across most of South Asia, the persistence allele is close to absent. The default state on this subcontinent is to stop making the enzyme entirely after weaning.
 
 ## What this looks like
 
@@ -89,19 +89,19 @@ Bloating after a glass of milk. A heavy feeling after kheer. Skin that flares af
 
 ## The South Asian workaround was always there
 
-Curd, chaas, lassi, kefir. Fermentation breaks down most of the lactose before it reaches you. The traditional plate already knew. Reorder by tolerance, not by habit — fermented dairy first, fresh milk last.`,
+Curd, chaas, lassi, kefir. Fermentation breaks down most of the lactose before it reaches you. The traditional plate already knew. Reorder by tolerance, not by habit - fermented dairy first, fresh milk last.`,
   },
   {
     _id: "nugget-sleep-paradox",
     title: "The Sleep Paradox",
     slug: "the-sleep-paradox",
     excerpt:
-      "1 in 3 adults get less than six hours of sleep. PER3 and CRY1 have already decided whether that's enough — and most of us never check. Find your chronotype before you fix your schedule.",
+      "1 in 3 adults get less than six hours of sleep. PER3 and CRY1 have already decided whether that's enough - and most of us never check. Find your chronotype before you fix your schedule.",
     category: "Sleep",
     readTime: 3,
     variant: 2,
     daysAgo: 3,
-    body: `Adult sleep need follows a normal distribution centred around seven and a half hours. Genuine short sleepers — the DEC2 mutation crowd — are about one to three percent of the population. The rest of us are simply exhausted.
+    body: `Adult sleep need follows a normal distribution centred around seven and a half hours. Genuine short sleepers - the DEC2 mutation crowd - are about one to three percent of the population. The rest of us are simply exhausted.
 
 ## Two genes set the schedule
 
@@ -113,19 +113,19 @@ Same wake time, six days a week. Caffeine before noon. Screens off thirty minute
 
 ## When to test
 
-If you have done the basics for a month and still feel mistimed against your own day, a wellness DNA panel can tell you which chronotype your genes prefer — and stop you from fighting yourself.`,
+If you have done the basics for a month and still feel mistimed against your own day, a wellness DNA panel can tell you which chronotype your genes prefer - and stop you from fighting yourself.`,
   },
   {
     _id: "nugget-supplement-waste-line",
     title: "The supplement waste line",
     slug: "the-supplement-waste-line",
     excerpt:
-      "₹1,00,000 a year is what an urban Indian spends on supplements they may not absorb. B12, D3, omega-3 — half of it rides on genes you have not read. Stop guessing. Test what you absorb.",
+      "₹1,00,000 a year is what an urban Indian spends on supplements they may not absorb. B12, D3, omega-3 - half of it rides on genes you have not read. Stop guessing. Test what you absorb.",
     category: "Nutrition",
     readTime: 4,
     variant: 3,
     daysAgo: 6,
-    body: `The supplement aisle has scaled faster than the science underneath it. Multivitamins, B-complexes, D3, omega-3, magnesium — most urban Indians take at least one, many take four or five, and almost none of them know if their body absorbs any.
+    body: `The supplement aisle has scaled faster than the science underneath it. Multivitamins, B-complexes, D3, omega-3, magnesium - most urban Indians take at least one, many take four or five, and almost none of them know if their body absorbs any.
 
 ## Where the money leaks
 
@@ -133,7 +133,7 @@ Variants in VDR change how you convert and use vitamin D. FUT2 and MTRR change h
 
 ## Test before you stack
 
-Two cheap blood panels — vitamin D, B12, ferritin, homocysteine — give you the actual deficit before you start spending. A wellness DNA panel then tells you whether you need the standard dose, a higher one, or a different form.
+Two cheap blood panels - vitamin D, B12, ferritin, homocysteine - give you the actual deficit before you start spending. A wellness DNA panel then tells you whether you need the standard dose, a higher one, or a different form.
 
 ## The default to walk away from
 
@@ -144,7 +144,7 @@ A daily pill that no one prescribed and no one measured. Replace it with two mon
     title: "Workouts don't read the same to everyone",
     slug: "workouts-dont-read-the-same",
     excerpt:
-      "~50% of your workout response is genetic — strength gain, recovery, endurance. ACTN3 alone decides sprinter or stayer. Train smarter, not just harder.",
+      "~50% of your workout response is genetic - strength gain, recovery, endurance. ACTN3 alone decides sprinter or stayer. Train smarter, not just harder.",
     category: "Fitness",
     readTime: 4,
     variant: 4,
@@ -168,7 +168,7 @@ Sleep, protein, and consistency are roughly the other half. Train the body you h
     title: "The Microbiome Mismatch",
     slug: "the-microbiome-mismatch",
     excerpt:
-      "70% of your immune system lives in your gut. No two microbiomes are alike. The probiotic that fixed your friend may do nothing for you. Your gut is a fingerprint — treat it like one.",
+      "70% of your immune system lives in your gut. No two microbiomes are alike. The probiotic that fixed your friend may do nothing for you. Your gut is a fingerprint - treat it like one.",
     category: "Microbiome",
     readTime: 3,
     variant: 5,
@@ -177,7 +177,7 @@ Sleep, protein, and consistency are roughly the other half. Train the body you h
 
 ## Why generic probiotics underperform
 
-The strain that fixed your colleague's bloating may not even take up residence in your gut. Microbiomes are shaped by birth route, antibiotics history, diet, and geography — and they resist colonisation. A one-size pill is the wrong unit of personalisation.
+The strain that fixed your colleague's bloating may not even take up residence in your gut. Microbiomes are shaped by birth route, antibiotics history, diet, and geography - and they resist colonisation. A one-size pill is the wrong unit of personalisation.
 
 ## Feed the bugs you already have
 
@@ -192,7 +192,7 @@ Curd, chaas, achaar, idli batter, dosa batter, dhokla, kanji. The traditional pl
     title: "Stress isn't equal",
     slug: "stress-isnt-equal",
     excerpt:
-      "COMT and FKBP5 decide how fast your nervous system clears stress. Some bodies clear it in hours. Others take days. If recovery takes you longer, it's chemistry — not weakness.",
+      "COMT and FKBP5 decide how fast your nervous system clears stress. Some bodies clear it in hours. Others take days. If recovery takes you longer, it's chemistry - not weakness.",
     category: "Stress",
     readTime: 3,
     variant: 6,
@@ -201,7 +201,7 @@ Curd, chaas, achaar, idli batter, dosa batter, dhokla, kanji. The traditional pl
 
 ## Two genes, two speeds
 
-COMT (Val158Met) controls how quickly catecholamines — adrenaline, noradrenaline, dopamine — are broken down. FKBP5 controls how sensitive your cells stay to cortisol after a stressor. Slow versions of either mean the stress signal lingers.
+COMT (Val158Met) controls how quickly catecholamines - adrenaline, noradrenaline, dopamine - are broken down. FKBP5 controls how sensitive your cells stay to cortisol after a stressor. Slow versions of either mean the stress signal lingers.
 
 ## What the slow-recovery body needs
 
@@ -225,11 +225,11 @@ Steady, regular sleep. Across the literature, it outperforms every supplement ma
 
 ## Ask for ApoB
 
-A standard lipid panel reports LDL cholesterol — a useful but blunt number. ApoB counts every atherogenic particle, including the small dense LDL that South Asian dyslipidaemia favours. It is a better single predictor of risk.
+A standard lipid panel reports LDL cholesterol - a useful but blunt number. ApoB counts every atherogenic particle, including the small dense LDL that South Asian dyslipidaemia favours. It is a better single predictor of risk.
 
 ## Ask for Lp(a)
 
-Lp(a) is mostly genetic. Diet and exercise barely move it. Most adults never get it measured even once — and a high Lp(a) adds independent cardiovascular risk on top of LDL.
+Lp(a) is mostly genetic. Diet and exercise barely move it. Most adults never get it measured even once - and a high Lp(a) adds independent cardiovascular risk on top of LDL.
 
 ## The dyslipidaemia dialect
 
@@ -240,7 +240,7 @@ Lower HDL. Higher triglycerides. More abdominal fat at lower body weights. Knowi
     title: "The Caffeine Code",
     slug: "the-caffeine-code",
     excerpt:
-      "~50% of adults are slow caffeine metabolisers. One cup lingers for ten hours instead of four. The gene is CYP1A2. It's not the coffee — it's the clearance.",
+      "~50% of adults are slow caffeine metabolisers. One cup lingers for ten hours instead of four. The gene is CYP1A2. It's not the coffee - it's the clearance.",
     category: "Nutrition",
     readTime: 9,
     variant: 8,
@@ -262,13 +262,13 @@ Same drink. Same dose. Opposite outcome. The gene decides.
 
 ## It is not just the heart
 
-A 2023 study in JAMA Network Open found that heavy coffee intake was linked to kidney dysfunction — albuminuria, hyperfiltration, hypertension — in slow CYP1A2 metabolisers, but not in fast ones. Half the people drinking the same coffee are running an unseen risk.
+A 2023 study in JAMA Network Open found that heavy coffee intake was linked to kidney dysfunction - albuminuria, hyperfiltration, hypertension - in slow CYP1A2 metabolisers, but not in fast ones. Half the people drinking the same coffee are running an unseen risk.
 
 If your kidneys, your sleep, and your blood pressure all started going sideways in your thirties, ask whether your coffee and your gene are mismatched.
 
-## Pregnancy slows everyone down — slow metabolisers most
+## Pregnancy slows everyone down - slow metabolisers most
 
-Caffeine half-life can stretch to fifteen hours by the third trimester as CYP1A2 activity drops. For women who are already slow metabolisers, the effective caffeine load on the fetus is much higher than the cup count suggests. Guidelines cap intake at 200mg/day for a reason — and for slow metabolisers, even that may be aggressive.
+Caffeine half-life can stretch to fifteen hours by the third trimester as CYP1A2 activity drops. For women who are already slow metabolisers, the effective caffeine load on the fetus is much higher than the cup count suggests. Guidelines cap intake at 200mg/day for a reason - and for slow metabolisers, even that may be aggressive.
 
 If pregnancy is on the horizon, this is a worth-knowing-now gene.
 
@@ -278,9 +278,9 @@ Even if you clear caffeine fast, you may still feel jittery, anxious, or wide-ey
 
 Speed of clearance and intensity of effect are not the same thing.
 
-## Caffeine releases stress hormones — some of us clear those slowly too
+## Caffeine releases stress hormones - some of us clear those slowly too
 
-COMT, the gene that clears the cortisol and adrenaline that caffeine triggers, comes in fast and slow versions of its own. If you are a slow CYP1A2 metaboliser with a slow COMT variant, you are essentially carrying caffeine in two ways at once — the molecule itself, and the stress hormones it released — for far longer than a fast/fast person.
+COMT, the gene that clears the cortisol and adrenaline that caffeine triggers, comes in fast and slow versions of its own. If you are a slow CYP1A2 metaboliser with a slow COMT variant, you are essentially carrying caffeine in two ways at once - the molecule itself, and the stress hormones it released - for far longer than a fast/fast person.
 
 The compounding is why one cup hits some people like three.
 
@@ -292,7 +292,7 @@ None of them is wrong about coffee. They are just three different bodies reading
 
 ## Two free experiments
 
-One: cut all caffeine after 12pm for two weeks. Note your sleep latency — how many minutes it takes you to fall asleep. If it drops by more than ten minutes, you are probably slow. Two: drink a strong coffee on a low-stress morning and a strong coffee in a high-stress evening. Note how long the jitters last. If the evening jitter outlasts the morning one by hours, your clearance is the variable, not the dose.
+One: cut all caffeine after 12pm for two weeks. Note your sleep latency - how many minutes it takes you to fall asleep. If it drops by more than ten minutes, you are probably slow. Two: drink a strong coffee on a low-stress morning and a strong coffee in a high-stress evening. Note how long the jitters last. If the evening jitter outlasts the morning one by hours, your clearance is the variable, not the dose.
 
 Self-experiments are useful. They are also slow, and they don't tell you why.
 
@@ -312,11 +312,11 @@ Coffee is the smallest example. Once you know the genes, you know more than the 
     readTime: 4,
     variant: 9,
     daysAgo: 22,
-    body: `Your calendar age is a fixed number. Your biological age — the age your tissues and cells are actually behaving — can be quite different. Up to twelve years apart, in either direction.
+    body: `Your calendar age is a fixed number. Your biological age - the age your tissues and cells are actually behaving - can be quite different. Up to twelve years apart, in either direction.
 
 ## How the gap is measured
 
-DNA methylation clocks — Horvath, Hannum, GrimAge, PhenoAge — read patterns of methyl tags across the genome and estimate biological age. They are not perfect, but they correlate strongly with mortality risk and disease incidence in large cohorts.
+DNA methylation clocks - Horvath, Hannum, GrimAge, PhenoAge - read patterns of methyl tags across the genome and estimate biological age. They are not perfect, but they correlate strongly with mortality risk and disease incidence in large cohorts.
 
 ## What closes the gap
 

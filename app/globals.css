@@ -49,7 +49,7 @@
 
   --e-out: cubic-bezier(0.22, 1, 0.36, 1);
 
-  /* Loaded via <link> tag in app/layout.tsx — exact same Google Fonts URL as matchgenes.html */
+  /* Loaded via <link> tag in app/layout.tsx - exact same Google Fonts URL as matchgenes.html */
   --ff: "Figtree", system-ui, sans-serif;
   --ff-display: "Fraunces", Georgia, serif;
 }
@@ -702,7 +702,7 @@ body::after {
   padding: 13px 20px;
 }
 
-/* Featured nugget — same footprint as the rest of the grid */
+/* Featured nugget - same footprint as the rest of the grid */
 .nugget--featured {
   grid-column: span 1;
 }
@@ -1468,7 +1468,7 @@ body::after {
   pointer-events: auto;
 }
 
-/* PDF capture mode — used when rendering article to PDF.
+/* PDF capture mode - used when rendering article to PDF.
    Strips dark theme & decorations so the export is print-friendly. */
 .pdf-capture {
   background: #ffffff !important;

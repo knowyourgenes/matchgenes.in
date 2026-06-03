@@ -101,7 +101,7 @@ export async function downloadCurrentArticleAsPdf(slug: string): Promise<void> {
 
 /**
  * Fetch the nugget detail page server-side, extract its article element,
- * and render it to PDF — without navigating the user away. Used from the
+ * and render it to PDF - without navigating the user away. Used from the
  * homepage card "Download PDF" button.
  */
 export async function downloadNuggetBySlug(slug: string): Promise<void> {

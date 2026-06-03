@@ -17,7 +17,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Exact font stack from matchgenes.html — Figtree static weights + Fraunces variable (opsz + wght axes) */}
+        {/* Exact font stack from matchgenes.html - Figtree static weights + Fraunces variable (opsz + wght axes) */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
