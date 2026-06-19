@@ -33,3 +33,9 @@ export const RELATED_POSTS_QUERY = groq`*[_type == "post" && category == $catego
 }`;
 
 export const ALL_SLUGS_QUERY = groq`*[_type == "post" && defined(slug.current)][].slug.current`;
+
+// Every nugget (including featured), newest first - used by the sitemap and the
+// llms.txt routes to enumerate all /nuggets/[id] pages.
+export const ALL_POSTS_QUERY = groq`*[_type == "post" && defined(slug.current)] | order(publishedAt desc) {
+  ${POST_FIELDS}
+}`;
