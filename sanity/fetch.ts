@@ -16,7 +16,7 @@ async function safeFetch<T>(
 ): Promise<T> {
   if (!isSanityConfigured) return fallback;
   try {
-    return await client.fetch<T>(query, params, { next: { revalidate: 60 } });
+    return await client.fetch<T>(query, params, { next: { revalidate: 3600 } });
   } catch (err) {
     console.warn("[sanity] fetch failed:", err);
     return fallback;

@@ -1,32 +1,25 @@
+import { Suspense } from "react";
 import Homepage from "../components/Homepage";
+import HomepageFromUrl from "../components/HomepageFromUrl";
 import SideRails from "../components/SideRails";
 import SiteFooter from "../components/SiteFooter";
 import SiteNav from "../components/SiteNav";
-import { CATEGORY_FILTERS, type FilterValue } from "../components/brand-assets";
 import { getFeaturedPost, getPosts } from "../sanity/fetch";
 
-type Search = { [key: string]: string | string[] | undefined };
+export const revalidate = 3600;
 
-export const revalidate = 60;
-
-export default async function Page({ searchParams }: { searchParams: Promise<Search> }) {
-  const [posts, featuredPost, params] = await Promise.all([
-    getPosts(),
-    getFeaturedPost(),
-    searchParams,
-  ]);
-
-  const raw = typeof params.category === "string" ? params.category : undefined;
-  const initialCategory: FilterValue =
-    raw && (CATEGORY_FILTERS as readonly string[]).includes(raw)
-      ? (raw as FilterValue)
-      : "All Nuggets";
+// No searchParams here: reading them would render this page on every request.
+// ?category= is read in the browser by HomepageFromUrl instead.
+export default async function Page() {
+  const [posts, featuredPost] = await Promise.all([getPosts(), getFeaturedPost()]);
 
   return (
     <>
       <SideRails />
       <SiteNav />
-      <Homepage posts={posts} featuredPost={featuredPost} initialCategory={initialCategory} />
+      <Suspense fallback={<Homepage posts={posts} featuredPost={featuredPost} />}>
+        <HomepageFromUrl posts={posts} featuredPost={featuredPost} />
+      </Suspense>
       <SiteFooter />
     </>
   );
