@@ -160,16 +160,14 @@ export default function Homepage({ posts, featuredPost, initialCategory = "All N
                     ? `No nuggets match “${trimmedQuery}”.`
                     : "No nuggets match your filters."}
               </div>
+              {/* This empty state is public. It previously named the CMS and
+                  linked to /studio, pointing visitors at the admin login. */}
               <p>
                 {posts.length === 0
-                  ? "Publish your first nugget in Sanity Studio to see it appear here."
+                  ? "New nuggets are on the way. Check back shortly."
                   : "Try a different category, clear your search, or browse all."}
               </p>
-              {posts.length === 0 ? (
-                <a href="/studio" className="btn btn--primary">
-                  Open Sanity Studio
-                </a>
-              ) : (
+              {posts.length === 0 ? null : (
                 <button
                   type="button"
                   className="btn btn--ghost"

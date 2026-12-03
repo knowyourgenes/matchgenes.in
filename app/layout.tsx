@@ -4,7 +4,8 @@ import RevealObserver from "../components/RevealObserver";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "MatchGenes Nuggets · Byte-Sized Wisdom · MatchGenes.life",
+  metadataBase: new URL("https://matchgenes.in"),
+  title: "MatchGenes Nuggets · Byte-Sized Wisdom · MatchGenes.in",
   description:
     "Bite-sized genomic wellness wisdom from MatchGenes. Quick, science-grounded reads you can finish in 60 seconds. Every nugget downloadable as a PDF.",
 };

@@ -406,7 +406,59 @@ async function deleteExistingPostsAndAuthors() {
   if (authorIds.length) console.log(`✓ deleted ${authorIds.length} authors`);
 }
 
+// ---------------------------------------------------------------------------
+// SAFETY GUARD
+// This script DELETES every existing content document before recreating it
+// from the seed data. Without these checks a single `pnpm seed` pointed at a
+// live dataset destroys all editorial work, with no undo.
+//   --dry-run            show the target and exit without writing anything
+//   --force-production   required to run against the "production" dataset
+// ---------------------------------------------------------------------------
+const seedArgv = process.argv.slice(2);
+const DRY_RUN = seedArgv.includes("--dry-run");
+const FORCE_PRODUCTION = seedArgv.includes("--force-production");
+
+async function confirmDestructive(): Promise<void> {
+  const ds = String(dataset);
+  console.log("");
+  console.log("  ***  DESTRUCTIVE OPERATION  ***");
+  console.log("  project : " + String(projectId));
+  console.log("  dataset : " + ds);
+  console.log("  This deletes ALL existing content documents in that dataset,");
+  console.log("  then recreates them from seed-data. Editorial changes are lost.");
+  console.log("");
+
+  if (DRY_RUN) {
+    console.log("  --dry-run given: nothing will be written. Exiting.");
+    process.exit(0);
+  }
+
+  if (ds === "production" && !FORCE_PRODUCTION) {
+    console.error("  REFUSING to run against the \"production\" dataset.");
+    console.error("  Back up first:  npx sanity dataset export " + ds + " backup.tar.gz");
+    console.error("  Then re-run with --force-production if you really mean it.");
+    process.exit(1);
+  }
+
+  if (!process.stdin.isTTY) {
+    console.error("  No interactive terminal, so no confirmation is possible.");
+    console.error("  Re-run from a terminal, or use --dry-run to preview.");
+    process.exit(1);
+  }
+
+  const readline = await import("node:readline/promises");
+  const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
+  const answer = await rl.question('  Type the dataset name ("' + ds + '") to continue: ');
+  rl.close();
+  if (answer.trim() !== ds) {
+    console.error("  Confirmation did not match. Aborted.");
+    process.exit(1);
+  }
+}
+
 async function seed() {
+  await confirmDestructive();
+
   console.log(`Seeding MatchGenes Sanity project ${projectId}/${dataset}...\n`);
   await deleteExistingPostsAndAuthors();
 

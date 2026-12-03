@@ -15,11 +15,11 @@ export default function SiteNav() {
 
   return (
     <nav className={`nav${scrolled ? " is-scrolled" : ""}`} id="nav">
-      <Link href="/" className="nav__logo" aria-label="MatchGenes.life">
+      <Link href="/" className="nav__logo" aria-label="MatchGenes.in">
         <div className="nav__logo-mark">M</div>
         <div className="nav__logo-text">
           <span className="nav__logo-name">MatchGenes</span>
-          <span className="nav__logo-tag">.life</span>
+          <span className="nav__logo-tag">.in</span>
         </div>
       </Link>
       <div className="nav__right">

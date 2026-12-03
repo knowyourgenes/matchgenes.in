@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 type Props = {
   title: string;
@@ -10,10 +10,18 @@ type Props = {
 export default function ShareRow({ title, slug }: Props) {
   const [copied, setCopied] = useState(false);
 
-  const getUrl = useCallback(() => {
-    if (typeof window === "undefined") return `/nuggets/${slug}`;
-    return new URL(`/nuggets/${slug}`, window.location.origin).toString();
-  }, [slug]);
+  // These share hrefs are built during the server render, where window is
+  // undefined. Returning a relative path there meant X and LinkedIn received
+  // "/nuggets/<slug>" with no host, so every shared link was broken. Use the
+  // site's absolute URL for the server pass, then the real origin on mount.
+  const SITE_URL = "https://matchgenes.in";
+  const [origin, setOrigin] = useState<string | null>(null);
+  useEffect(() => setOrigin(window.location.origin), []);
+
+  const getUrl = useCallback(
+    () => new URL(`/nuggets/${slug}`, origin ?? SITE_URL).toString(),
+    [slug, origin],
+  );
 
   const onCopy = async () => {
     try {

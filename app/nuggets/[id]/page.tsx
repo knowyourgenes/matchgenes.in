@@ -21,7 +21,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { id } = await params;
   const post = await getPostBySlug(id);
-  if (!post) return { title: "Nugget not found · matchgenes.life" };
+  if (!post) return { title: "Nugget not found · matchgenes.in" };
   return {
     title: `${post.title} · MatchGenes`,
     description: post.excerpt,
